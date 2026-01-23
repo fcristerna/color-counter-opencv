@@ -18,7 +18,7 @@ class CounterUI:
             panel,
             "COLOR COUNTER",
             (20, 40),
-            cv2.FONT_HERSHEY_COMPLEX,
+            cv2.FONT_HERSHEY_TRIPLEX,
             1,
             (0, 255, 255),
             2,
@@ -59,7 +59,7 @@ class CounterUI:
         panel = self.base.copy()
 
         t = datetime.datetime.now().strftime("%H:%M:%S")
-        cv2.putText(panel, t, (self.width - 120, 40), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 255, 0), 1)
+        cv2.putText(panel, t, (self.width - 120, 40), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 255), 1)
 
         y0 = 110
         step = 90
