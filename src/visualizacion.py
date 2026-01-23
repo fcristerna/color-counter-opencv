@@ -138,8 +138,7 @@ def overlay_colored_masks(frame, detectors, masks):
 
     for d in detectors:
         mask = masks.get(d.name)
-        if mask is None:
-            continue
-        out = cv2.add(out, d.colorize(mask))
+        if mask is not None:
+            out = cv2.add(out, d.colorize(mask))
 
     return out
