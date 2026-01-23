@@ -22,7 +22,7 @@ How it works
 Project structure
 - `src/app.py` main loop (camera, ROI, counters, events)
 - `src/color_detector.py` small helper class for counting + hysteresis
-- `src/visualizacion.py` UI panel + ROI drawing + colored mask overlay
+- `src/visualization.py` UI panel + ROI drawing + colored mask overlay
 - `output/` generated logs and stats (ignored by git)
 
 ---

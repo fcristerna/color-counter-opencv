@@ -6,7 +6,7 @@ import csv
 
 
 from color_detector import ColorDetector
-from visualizacion import CounterUI, draw_roi, overlay_colored_masks
+from visualization import CounterUI, draw_roi, overlay_colored_masks
 import os
 OUTPUT_DIR = "output"
 if not os.path.exists(OUTPUT_DIR):
@@ -20,8 +20,7 @@ DEFAULT_MARGIN = 1500
 def setup_detectors():
     return [
         ColorDetector(
-            "Yellow",
-            [10, 80, 80],
+            "Yellow",[10, 80, 80],
             [35, 255, 255],
             (0, 255, 255),
         ),
