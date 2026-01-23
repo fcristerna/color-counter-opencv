@@ -4,9 +4,13 @@ import numpy as np
 import datetime
 import csv
 
+
 from color_detector import ColorDetector
 from visualizacion import CounterUI, draw_roi, overlay_colored_masks
-
+import os
+OUTPUT_DIR = "output"
+if not os.path.exists(OUTPUT_DIR):
+    os.makedirs(OUTPUT_DIR)
 
 R1, R2 = 250, 920
 C1, C2 = 840, 1200
@@ -32,12 +36,11 @@ def setup_detectors():
             [145, 120, 120],
             [170, 255, 255],
             (203, 192, 255),
-        ),
-    ]
+        ),]
 
 def save_stats(detectors, base_name="stats"):
     ts = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
-    fname = f"{base_name}_{ts}.txt"
+    fname = os.path.join(OUTPUT_DIR, f"{base_name}_{ts}.txt")   
     total = sum(d.count for d in detectors)
 
     with open(fname, "w", encoding="utf-8") as f:
@@ -75,7 +78,7 @@ def main():
     paused = False
 
     run_ts = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
-    csv_name = f"events_{run_ts}.csv"
+    csv_name = os.path.join(OUTPUT_DIR, f"events_{run_ts}.csv")
     csv_file = open(csv_name, "w", newline="", encoding="utf-8")
     csv_writer = csv.writer(csv_file)
     csv_writer.writerow(["timestamp", "event", "color", "count", "active_pixels"])
@@ -163,7 +166,8 @@ def main():
                 for d in detectors:
                     d.reset()
                 log_event("reset", "all", 0, 0)
-                print("reset")
+                print("rese")
+
             if key == ord("s"):
                 save_stats(detectors)
                 log_event("save_stats", "all", sum(d.count for d in detectors), 0)
