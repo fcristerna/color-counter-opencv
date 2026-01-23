@@ -1,0 +1,13 @@
+COLOR COUNTS
+date: 2026-01-22 20:00:35
+
+Green      : 2
+Blue       : 0
+Red        : 2
+
+TOTAL      : 4
+
+PERCENTAGES
+Green      : 50.00%
+Blue       : 0.00%
+Red        : 50.00%

@@ -1,0 +1,15 @@
+timestamp,event,color,count,active_pixels
+2026-01-22T21:18:55,color_pass,Yellow,1,195664
+2026-01-22T21:20:42,color_pass,Blue,1,58900
+2026-01-22T21:20:49,color_pass,Yellow,2,52709
+2026-01-22T21:20:52,color_pass,Blue,2,50297
+2026-01-22T21:21:04,color_pass,Blue,3,50986
+2026-01-22T21:21:06,color_pass,Blue,4,52885
+2026-01-22T21:21:07,color_pass,Blue,5,51725
+2026-01-22T21:21:11,color_pass,Pink,1,52767
+2026-01-22T21:21:13,color_pass,Blue,6,51774
+2026-01-22T21:21:15,color_pass,Yellow,3,53498
+2026-01-22T21:21:16,color_pass,Blue,7,50300
+2026-01-22T21:21:17,color_pass,Yellow,4,53859
+2026-01-22T21:21:20,color_pass,Yellow,5,50115
+2026-01-22T21:21:22,color_pass,Yellow,6,50579

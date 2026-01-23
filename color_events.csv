@@ -1,0 +1,4 @@
+timestamp,event_type,color,counter_value,active_pixels
+2026-01-22T20:40:32,color_pass,amarillo,1,77452
+2026-01-22T20:40:40,color_pass,amarillo,2,72981
+2026-01-22T20:40:42,color_pass,amarillo,3,74279
