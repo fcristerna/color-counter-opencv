@@ -1,4 +1,7 @@
 # Color Counter (OpenCV + HSV)
+
+# Demo video: https://youtu.be/FNCdy6R-BZc
+
 Small computer vision project that detects and counts color passes in real time using a webcam.
 It uses HSV masks, a fixed ROI (count area), and a threshold + margin (hysteresis) to avoid double counting.
 
